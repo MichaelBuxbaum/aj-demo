@@ -26,6 +26,5 @@ gcloud iam workload-identity-pools providers create-oidc terraform-cloud-provide
     --workload-identity-pool="terraform-cloud-pool" ^
     --display-name="Terraform Cloud OIDC Provider" ^
     --issuer-uri="https://app.terraform.io" ^
-    --allowed-audiences="gcp.workload.identity" ^
     --attribute-mapping="google.subject=assertion.sub,attribute.aud=assertion.aud,attribute.terraform_organization_name=assertion.terraform_organization_name,attribute.terraform_workspace_name=assertion.terraform_workspace_name" ^
     --attribute-condition="assertion.terraform_workspace_name == 'aj-demo' && assertion.terraform_organization_name == 'Buxbaum'"
