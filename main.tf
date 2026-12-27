@@ -9,6 +9,7 @@ terraform {
 
 provider "google" {
     region = "us-central1"
+    project = "gen-lang-client-0873119773"
 }
 
 resource "google_storage_bucket" "aj-demo" {
